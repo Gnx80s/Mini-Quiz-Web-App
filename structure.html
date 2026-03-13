@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mini Quiz — Coding Journey</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <header>
+          <h1>Mini Quiz</h1>
+          <p class="sub">Practice for your coding journey</p>
+        </header>
+
+        <nav class="subjects" id="subjects"></nav>
+
+        <footer class="sidebar-footer">
+          <small>Pick a subject → pick a topic → start</small>
+        </footer>
+      </aside>
+
+      <main class="main">
+        <section class="panel" id="panel">
+          <div class="welcome" id="welcome">
+            <h2>Welcome</h2>
+            <p>
+              Select a subject and topic from the left to begin a short
+              5-question quiz.
+            </p>
+          </div>
+
+          <div class="quiz hidden" id="quiz">
+            <div class="quiz-header">
+              <div class="topic-info">
+                <h3 id="subjectName">Subject</h3>
+                <small id="topicName">Topic</small>
+              </div>
+              <div class="progress">
+                <div id="progressText">Question 1 / 5</div>
+                <div class="bar">
+                  <div id="progressBar" class="fill" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <form id="questionForm" class="question-form" autocomplete="off">
+              <fieldset id="questionField">
+                <!-- Question injected here -->
+              </fieldset>
+
+              <div class="controls">
+                <button type="button" id="prevBtn" class="btn secondary">
+                  Previous
+                </button>
+                <button type="button" id="nextBtn" class="btn primary">
+                  Next
+                </button>
+                <button type="button" id="submitBtn" class="btn success hidden">
+                  Submit
+                </button>
+              </div>
+            </form>
+
+            <div id="result" class="result hidden">
+              <h3 id="scoreHeading"></h3>
+              <p id="scoreText"></p>
+              <div class="result-actions">
+                <button id="retryBtn" class="btn secondary">Retry Topic</button>
+                <button id="reviewBtn" class="btn primary">
+                  Review Answers
+                </button>
+                <button id="backToTopicsBtn" class="btn plain">
+                  Back to Topics
+                </button>
+              </div>
+            </div>
+
+            <div id="review" class="review hidden">
+              <h3>Review</h3>
+              <div id="reviewList"></div>
+              <div class="result-actions">
+                <button id="closeReviewBtn" class="btn primary">
+                  Close Review
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
