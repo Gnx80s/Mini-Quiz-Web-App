@@ -1,4 +1,4 @@
-# Mini Quiz Web appliication 
+# Mini Quiz Web application 
 
 A simple interactive quiz web application designed to help users practice basic programming concepts. The app allows users to select a subject and topic, answer multiple-choice questions, and review their results at the end.
 
@@ -66,7 +66,7 @@ No additional setup or dependencies are required.
 ## Project Structure
 
 <pre>
-Quiz/
+Minii_Quiz_Web_App/
 |
 ├── ReadMe.md           # This file     
 |
